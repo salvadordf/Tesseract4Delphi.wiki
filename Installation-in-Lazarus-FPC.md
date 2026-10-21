@@ -1,6 +1,6 @@
 To compile and install Tesseract4Delphi in Lazarus you need to follow these steps :
 
-* Download the latest version of Tesseract4Delphi from [GitHub](https://github.com/salvadordf/VirtualTouchKeyboard4Delphi).
+* Download the latest version of Tesseract4Delphi from [GitHub](https://github.com/salvadordf/Tesseract4Delphi).
 * Decompress Tesseract4Delphi into a directory and make sure your user has write privileges in that directory.
 * Run Lazarus.
 * Open the file packages\Tesseract4Delphi.lpk from the Package→Open Package File (*.lpk)... menu.
